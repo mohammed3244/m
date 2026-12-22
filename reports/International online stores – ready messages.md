@@ -1,5 +1,7 @@
 # Ready messages for the embroidery shop
 
+> **Replaced on 22 December 2026.** The embroidery idea was dropped. The new plan is "Shop that ships worldwide from Istanbul – plan" in this folder.
+
 *These go with "International online stores and your plan". 22 December 2026.*
 
 Fill in every [ ]. Delete what does not apply. Always write the truth, also when it is different from the text here.

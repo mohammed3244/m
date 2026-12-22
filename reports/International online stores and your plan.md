@@ -1,5 +1,7 @@
 # Small online stores that sell to the world: can you do it too?
 
+> **Replaced on 22 December 2026.** The embroidery idea was dropped. The new plan is "Shop that ships worldwide from Istanbul – plan" in this folder.
+
 *22 December 2026. Written for you: Istanbul, family in the West Bank, USD 10,000–15,000. 1,000 AI agents worked on this.*
 
 **Yes, partly. You can copy how these stores work, but not their size.** They needed years.
