@@ -62,7 +62,7 @@ The German prices include delivery in Germany. The UK pages do not say if delive
 | 20 | about zero |
 | 30 | about $4,300 up |
 
-If every order is only 100 pairs, you need 29 orders to reach zero. To keep $1,500 a month before income tax you need about 5 orders a month. So plan no salary for the first 6–9 months. Your rent and food are not in this plan.
+This table counts only 5% for people who bring you buyers. If finding one buyer costs you $200, you need about 30 orders to reach zero, not 20. If every order is only 100 pairs, you need 29 orders even without that $200. To keep $1,500 a month before income tax you need about 5 orders a month. So plan no salary for the first 6–9 months. Your rent and food are not in this plan.
 
 ## Who to sell to first
 

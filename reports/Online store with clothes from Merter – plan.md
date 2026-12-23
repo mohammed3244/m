@@ -171,7 +171,7 @@ The messages to copy, and what to check on each dress, are in the [second file](
 
 ## Clothes or socks?
 
-My [earlier plan with custom socks](Shop%20that%20ships%20worldwide%20from%20Istanbul%20–%20plan.md) pays back all its costs with about 20 orders in the first year. A normal order there is 100 pairs. With clothes, even 81 dress orders and 26 boxes bring no profit. All 12 AI judges chose socks over clothes. Most said: the main money in socks, only a small test in clothes. But socks also need buyers, and nobody has ordered yet.
+My [earlier plan with custom socks](Shop%20that%20ships%20worldwide%20from%20Istanbul%20–%20plan.md) pays back all its costs with about 20 orders in the first year, or about 30 if finding one buyer costs $200. A normal order there is 100 pairs. With clothes, even 81 dress orders and 26 boxes bring no profit. All 12 AI judges chose socks over clothes. Most said: the main money in socks, only a small test in clothes. But socks also need buyers, and nobody has ordered yet.
 
 I put clothes first here only because you asked for clothes and Step 1 is free. Send the message to the sock makers in the same weeks. If clothes get no yes by 15 January, do the sock test. Do not pay for both tests at once.
 
